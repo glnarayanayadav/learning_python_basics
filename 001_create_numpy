@@ -1,0 +1,10 @@
+import numpy as np
+arr = np.array([1, 2, 3, 4, 5])
+print("array type:", type(arr))
+print("array shape:", arr.shape)
+print("array dimension:", arr.ndim)
+print("array size:", arr.size)
+
+##2d array
+arr_2d = np.array([[1, 2, 3], [4, 5, 6]])
+print("2d array type:", arr_2d)
